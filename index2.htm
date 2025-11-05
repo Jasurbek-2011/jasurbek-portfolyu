@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jasurbek</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* --- Umumiy Stil --- */
+    body {
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* --- Navbar --- */
+    .glass-nav {
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+    }
+
+    /* --- Hero --- */
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* --- Portfolio --- */
+    .card img {
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    /* --- Animatsiyalar --- */
+    .btn:hover {
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+
+    .pr2 {
+      width: 416px;
+      height: 235px;
+    }
+
+    .pr3 {
+      width: 416px;
+      height: 235px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="#">Jasurbek</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Bosh sahifa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Men haqimda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Ko‘nikmalar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero d-flex align-items-center text-center text-light">
+    <div class="container">
+      <h1 class="display-3 fw-bold mb-3 animate__animated animate__fadeInDown">Salom, men Jasurbek <span
+          class="text-primary">Web Dasturchiman</span></h1>
+      <p class="lead mb-4 animate__animated animate__fadeInUp">Zamonaviy, tez va chiroyli veb saytlar yarataman.</p>
+      <a href="#portfolio" class="btn btn-primary btn-lg rounded-pill px-4 shadow">Ishlarimni ko‘rish</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Men haqimda</h2>
+      <p class="lead text-muted">Men frontend dasturchiman. HTML, CSS, JavaScript va Bootstrap yordamida professional
+        veb loyihalar tayyorlayman.
+        Har bir mijoz uchun shaxsiylashtirilgan dizayn va mukammal foydalanuvchi tajribasini yarataman.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-5 text-center bg-dark text-light">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Ko‘nikmalarim</h2>
+      <div class="row g-4">
+        <div class="col-md-3"><i class="bi bi-code-slash fs-1 text-primary"></i>
+          <h5 class="mt-2">HTML5 / CSS3</h5>
+        </div>
+        <div class="col-md-3"><i class="bi bi-bootstrap-fill fs-1 text-primary"></i>
+          <h5 class="mt-2">Bootstrap 5</h5>
+        </div>
+        <div class="col-md-3"><i class="bi bi-filetype-js fs-1 text-primary"></i>
+          <h5 class="mt-2">JavaScript</h5>
+        </div>
+        <div class="col-md-3"><i class="bi bi-laptop fs-1 text-primary"></i>
+          <h5 class="mt-2">Responsive Dizayn</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5">Portfolio</h2>
+      <div class="row g-4">
+        <div class="col-md-4" >
+          <div class="card shadow-sm border-0">
+            <img src="i.webp" class="card-img-top" alt="Project 1" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio Sayt</h5>
+              <p class="card-text text-muted">Bootstrap yordamida tayyorlangan portfolio shabloni.</p>
+              <!-- Button trigger modal -->
+
+
+              <!-- Modal -->
+              <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="exampleModalLabel"><i class="bi bi-exclamation-triangle-fill"></i> Ishdan chiqdi </h1>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                      Tez orada ishga tushadi
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-outline-info" data-bs-dismiss="modal">Yopish </button>
+                      
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0">
+            <img src="i (1).webp" class="card-img-top pr2" alt="Project 2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <div class="card-body">
+              <h5 class="card-title">Landing Page</h5>
+              <p class="card-text text-muted">Marketing uchun professional landing page dizayni.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0">
+            <img src="i (2).webp" class="card-img-top pr3" alt="Project 3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <div class="card-body">
+              <h5 class="card-title">Biznes Sayt</h5>
+              <p class="card-text text-muted">Korporativ biznes uchun mos sayt dizayni.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 text-center bg-dark text-light">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Aloqa</h2>
+      <form class="col-md-6 mx-auto">
+        <input type="text" class="form-control mb-3" placeholder="Ismingiz" required>
+        <input type="email" class="form-control mb-3" placeholder="Email manzilingiz" required>
+        <textarea class="form-control mb-3" rows="4" placeholder="Xabaringiz" required></textarea>
+        <button class="btn btn-primary w-100">Yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-3 text-center text-light bg-secondary">
+    <p class="mb-0">© 2025 SuperSayt | Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Animate CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</body>
+
+</html>
